@@ -1,5 +1,5 @@
 // Replace this with the APS-restricted Google Form URL when it is ready.
-const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSe0ci0rGM67nQEsZb04eP_tLHokZ8DmMmJDsbb8uvUaYz0s-A/viewform?usp=dialog";
+const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSd4Ut4wM8blrZZm1QQnlNrJS9ax4Fm2Szbr2bBJ-mCIQsjM1g/viewform?usp=publish-editor";
 
 const formLinks = document.querySelectorAll("[data-form-link]");
 const formStatus = document.querySelector("[data-form-status]");
